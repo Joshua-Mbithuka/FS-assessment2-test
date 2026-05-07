@@ -1,0 +1,13 @@
+ticket_id,assigned_to,category,priority,status,created_date,resolved_date,branch
+T001,Alice,Hardware,High,Resolved,2024-01-05,2024-01-06,Nairobi
+T002,Bob,Software,Medium,Resolved,2024-01-10,2024-01-12,Mombasa
+T003,Alice,Network,High,Resolved,2024-01-15,2024-01-16,Nairobi
+T004,Carol,Software,Low,Open,2024-01-20,,Kisumu
+T005,Bob,Hardware,High,Resolved,2024-02-02,2024-02-03,Nairobi
+T006,Alice,Software,Medium,Resolved,2024-02-10,2024-02-12,Mombasa
+T007,Carol,Network,High,Open,2024-02-15,,Nairobi
+T008,David,Hardware,Low,Resolved,2024-02-20,2024-02-21,Kisumu
+T009,David,Software,Medium,Resolved,2024-03-01,2024-03-02,Mombasa
+T010,Bob,Network,High,Resolved,2024-03-10,2024-03-11,Nairobi
+T011,Alice,Hardware,Medium,Resolved,2024-03-15,2024-03-16,Kisumu
+T012,Carol,Software,High,Open,2024-03-20,,Mombasa
